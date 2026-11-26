@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tabak-brucker-de is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Tabak Brucker is a family‑owned German retailer of tobacco products, cigarettes, e‑cigarettes, liquids, shisha and accessories, operating since 1920 in Rosenheim. The online shop offers a wide selection of brands, fast delivery within Germany, and emphasizes customer service, trusted‑shop certification, and compliance with age‑verification regulations. It presents detailed information about its history, product range, payment and shipping terms, and privacy policy on its website.
 
 **Areas:** Tobacco · IQOS · Shisha
 
 ## Tabak Brucker on APIs.io
 
 Everything profiled for Tabak Brucker is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tabak-brucker-de/](https://apis.io/providers/tabak-brucker-de/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Tabak Brucker API](https://apis.io/apis/tabak-brucker-de/tabak-brucker-api/) — API reference page discovered at https://www.tabak-b... (placeholder)
 
 ### Published properties
 
@@ -90,23 +86,24 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://tabak-brucker.de/)
+- [Website](https://www.tabak-brucker.de/)
+- [Terms of service](https://www.tabak-brucker.de/agb)
 - [Privacy policy](https://www.tabak-brucker.de/datenschutz)
 
 ## API Evangelist rating
 
-**Kin Score 6.1** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 7.3** — minimal · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 6.4 |
-| Access clarity | 8.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 17.0 |
 
-**Agent readiness 14.2** — agent-aware
+**Agent readiness 9.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -120,9 +117,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | — |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -132,11 +129,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tabak-brucker-de/](https://apis.io/providers/tabak-brucker-de/).
 
